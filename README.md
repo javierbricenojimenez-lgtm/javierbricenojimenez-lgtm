@@ -1,20 +1,32 @@
-# Hola, soy Javier Briceño 👋
+# Hola, soy Javier Briceño
 
-Desarrollador web con background en Finanzas y Datos.
-Construyo soluciones donde la tecnología se encuentra con las finanzas.
+**Técnico en Finanzas con experiencia administrativa, en desarrollo hacia un rol de analista.**
 
-## 🚀 Sobre mí
-- 📊 Background en **Finanzas y Análisis de Datos**
-- 💻 Aprendiendo **Python, SQL y Desarrollo Web**
-- 🌐 Fundador de **JB Digital** — Servicio de presencia digital (WEB Y ADS)
-- 📍 Chile 
-- 🎯 Meta: FinTech & Data Analytics
+Estoy construyendo un portafolio de proyectos para aplicar mis conocimientos financieros y administrativos al análisis de datos, la mejora de procesos y la resolución de problemas de negocio. Mi objetivo es dar el siguiente paso profesional hacia un puesto de analista de datos, operaciones, finanzas o control de gestión.
 
-## 🛠 Tecnologías
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+## Conocimientos que aplico
 
-## 📂 Proyectos destacados
-> Próximamente — construyendo el portafolio 🔨
+- **Excel intermedio-avanzado:** organización, revisión y análisis de información administrativa y financiera.
+- **Power Query:** limpieza, orden y transformación de datos; combinación y consolidación de varios archivos en una sola fuente de información.
+- **SQL básico:** consultas y exploración de datos, con aprendizaje continuo mediante proyectos.
+- **Inteligencia artificial aplicada:** uso de herramientas de IA para investigar, estructurar soluciones, apoyar la programación y desarrollar proyectos. Busco comprender y verificar los resultados que generan.
+
+## Lo que estoy desarrollando
+
+Estoy aprendiendo Python mediante proyectos prácticos de procesamiento de datos, automatización y creación de herramientas. Mi enfoque es conectar cada solución con una necesidad concreta: reducir tareas repetitivas, mejorar la calidad de la información y facilitar decisiones basadas en datos.
+
+Estoy orientando mi aprendizaje hacia indicadores de gestión, análisis financiero, conciliación de información y reportes útiles para las empresas.
+
+## Proyecto destacado
+
+### [Expense Tracker](https://github.com/javierbricenojimenez-lgtm/expense-tracker)
+
+Proyecto de aprendizaje de gestión financiera personal desarrollado con apoyo de IA, utilizando **Python, Streamlit, SQLite y pandas**. Permite registrar ingresos y gastos, consultar indicadores y exportar reportes. La demostración utiliza datos ficticios.
+
+[Probar la demostración](https://expense-tracker-javier.streamlit.app/)
+
+## Mi objetivo profesional
+
+Busco una oportunidad para aportar desde mi experiencia administrativa y formación financiera, seguir aprendiendo y crecer en un equipo de análisis. Este portafolio refleja mi progreso y las soluciones que voy construyendo.
+
+**Chile · Finanzas · Administración · Análisis de datos · Automatización e IA aplicada**
