@@ -8,14 +8,15 @@ Estoy construyendo un portafolio de proyectos para aplicar mis conocimientos fin
 
 - **Excel intermedio-avanzado:** organización, revisión y análisis de información administrativa y financiera.
 - **Power Query:** limpieza, orden y transformación de datos; combinación y consolidación de varios archivos en una sola fuente de información.
+- **Python básico:** desarrollo de scripts sencillos y proyectos de práctica para procesar información y automatizar tareas, con apoyo de IA y aprendizaje continuo.
 - **SQL básico:** consultas y exploración de datos, con aprendizaje continuo mediante proyectos.
 - **Inteligencia artificial aplicada:** uso de herramientas de IA para investigar, estructurar soluciones, apoyar la programación y desarrollar proyectos. Busco comprender y verificar los resultados que generan.
 
 ## Lo que estoy desarrollando
 
-Estoy aprendiendo Python mediante proyectos prácticos de procesamiento de datos, automatización y creación de herramientas. Mi enfoque es conectar cada solución con una necesidad concreta: reducir tareas repetitivas, mejorar la calidad de la información y facilitar decisiones basadas en datos.
+Estoy desarrollando proyectos prácticos que combinan **Excel, Power Query, SQL, Python e inteligencia artificial**, eligiendo las herramientas según el problema que necesito resolver.
 
-Estoy orientando mi aprendizaje hacia indicadores de gestión, análisis financiero, conciliación de información y reportes útiles para las empresas.
+A través de estos proyectos sigo fortaleciendo mis habilidades de limpieza, transformación y análisis de datos, conciliación de archivos, automatización de tareas y elaboración de reportes e indicadores de gestión. Busco aplicar lo aprendido a necesidades administrativas, financieras y operativas: reducir trabajo manual, mejorar la calidad de la información y apoyar decisiones basadas en datos.
 
 ## Proyecto destacado
 
