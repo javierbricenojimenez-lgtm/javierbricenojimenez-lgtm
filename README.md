@@ -14,7 +14,7 @@ Estoy construyendo un portafolio de proyectos para aplicar mis conocimientos fin
 
 ## Lo que estoy desarrollando
 
-Estoy desarrollando proyectos prácticos que combinan **Excel, Power Query, SQL, Python e inteligencia artificial**, eligiendo las herramientas según el problema que necesito resolver.
+Estoy desarrollando proyectos prácticos con herramientas como **Excel, Power Query, SQL, Python e inteligencia artificial**, eligiendo las herramientas según el problema que necesito resolver.
 
 A través de estos proyectos sigo fortaleciendo mis habilidades de limpieza, transformación y análisis de datos, conciliación de archivos, automatización de tareas y elaboración de reportes e indicadores de gestión. Busco aplicar lo aprendido a necesidades administrativas, financieras y operativas: reducir trabajo manual, mejorar la calidad de la información y apoyar decisiones basadas en datos.
 
