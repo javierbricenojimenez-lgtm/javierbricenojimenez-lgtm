@@ -1,33 +1,42 @@
 # Hola, soy Javier Briceño
 
-**Técnico en Finanzas con experiencia administrativa, en desarrollo hacia un rol de analista.**
+**Técnico en Finanzas · Costos, control de gestión y análisis de datos**
 
-Estoy construyendo un portafolio de proyectos para aplicar mis conocimientos financieros y administrativos al análisis de datos, la mejora de procesos y la resolución de problemas de negocio. Mi objetivo es dar el siguiente paso profesional hacia un puesto de analista de datos, operaciones, finanzas o control de gestión.
+Trabajo con costos y facturas, y uso datos para responder preguntas simples pero importantes: dónde se va la plata, qué no calza y qué conviene corregir primero.
 
-## Conocimientos que aplico
+Tengo más de 2 años de experiencia en costos y control de facturas en empresas de retail y alimentos. Hoy busco crecer hacia **control de gestión y análisis financiero**.
 
-- **Excel intermedio-avanzado:** organización, revisión y análisis de información administrativa y financiera.
-- **Power Query:** limpieza, orden y transformación de datos; combinación y consolidación de varios archivos en una sola fuente de información.
-- **Python básico:** desarrollo de scripts sencillos y proyectos de práctica para procesar información y automatizar tareas, con apoyo de IA y aprendizaje continuo.
-- **SQL básico:** consultas y exploración de datos, con aprendizaje continuo mediante proyectos.
-- **Inteligencia artificial aplicada:** uso de herramientas de IA para investigar, estructurar soluciones, apoyar la programación y desarrollar proyectos. Busco comprender y verificar los resultados que generan.
+## Lo que hago en mi trabajo
 
-## Lo que estoy desarrollando
+- **Automatizo tareas manuales.** Con Power Query convierto facturas PDF en datos ordenados en Excel y los cruzo con el maestro, con cerca de un 90 % menos de tiempo de digitación.
+- **Controlo costos y gastos.** Valido documentación en SAP, detecto diferencias y preparo reportes para jefatura.
+- **Resuelvo inconsistencias.** He revisado facturas contra órdenes de compra y recepciones, junto a compras, bodega y finanzas.
 
-Estoy desarrollando proyectos prácticos con herramientas como **Excel, Power Query, SQL, Python e inteligencia artificial**, eligiendo las herramientas según el problema que necesito resolver.
+## Proyectos destacados
 
-A través de estos proyectos sigo fortaleciendo mis habilidades de limpieza, transformación y análisis de datos, conciliación de archivos, automatización de tareas y elaboración de reportes e indicadores de gestión. Busco aplicar lo aprendido a necesidades administrativas, financieras y operativas: reducir trabajo manual, mejorar la calidad de la información y apoyar decisiones basadas en datos.
+| Proyecto | Pregunta de negocio | Qué encontré | Herramientas |
+| --- | --- | --- | --- |
+| [E-commerce Olist](https://github.com/javierbricenojimenez-lgtm/analisis-ecommerce-olist) | ¿Quién concentra los atrasos y cuánto afectan al cliente? | 39 vendedores acumulan el 28 % de los atrasos | SQL · Power BI · Excel |
+| [Gastos vs. presupuesto](https://github.com/javierbricenojimenez-lgtm/analisis-gastos-presupuesto-2014) | ¿Qué áreas gastaron más de lo planificado? | El gasto superó el plan en 5,85 %, y un área se pasó en 44,4 % | Excel · Power BI · DAX |
+| [Rentabilidad y presupuesto](https://github.com/javierbricenojimenez-lgtm/financial-performance) | ¿Por qué una empresa vende más, pero gana menos? | Ventas +8 %, utilidad −$3 millones, por mayores costos y gastos | SQL · Python |
+| [Control de facturas](https://github.com/javierbricenojimenez-lgtm/control-facturas-power-query) | ¿Qué facturas necesitan revisión? | Alertas por montos, órdenes de compra, proveedores y posibles duplicados | Excel · Power Query |
+| [Retail BI](https://github.com/javierbricenojimenez-lgtm/retail-bi) | ¿Qué productos no se recuperaron tras una caída? | 318 de 543 productos seguían bajo su nivel previo | SQL · Power BI |
 
-## Proyecto destacado
+Los proyectos usan datos públicos, de muestra o ficticios, y cada uno lo indica. Ninguno contiene información de mis empleadores.
 
-### [Expense Tracker](https://github.com/javierbricenojimenez-lgtm/expense-tracker)
+## Herramientas
 
-Proyecto de aprendizaje de gestión financiera personal desarrollado con apoyo de IA, utilizando **Python, Streamlit, SQLite y pandas**. Permite registrar ingresos y gastos, consultar indicadores y exportar reportes. La demostración utiliza datos ficticios.
+- **Análisis:** Excel · SQL · Power BI y DAX
+- **Automatización:** Power Query · Python básico
+- **Finanzas:** SAP · costos · conciliaciones · análisis de desviaciones
 
-[Probar la demostración](https://expense-tracker-javier.streamlit.app/)
+Uso inteligencia artificial como apoyo para programar, estructurar y revisar mi trabajo.
 
-## Mi objetivo profesional
+## Formación
 
-Busco una oportunidad para aportar desde mi experiencia administrativa y formación financiera, seguir aprendiendo y crecer en un equipo de análisis. Este portafolio refleja mi progreso y las soluciones que voy construyendo.
+- Técnico Profesional en Finanzas, con diplomas en Contabilidad y en Costos y Presupuestos
+- En preparación: Microsoft Power BI Data Analyst (PL-300)
 
-**Chile · Finanzas · Administración · Análisis de datos · Automatización e IA aplicada**
+## Conversemos
+
+[LinkedIn](https://www.linkedin.com/in/javier-brice%C3%B1o-59b218334/) · javierbricenojimenez@gmail.com · Santiago, Chile
