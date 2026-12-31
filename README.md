@@ -17,6 +17,7 @@ Tengo más de 2 años de experiencia en costos y control de facturas en empresas
 | Proyecto | Pregunta de negocio | Qué encontré | Herramientas |
 | --- | --- | --- | --- |
 | [E-commerce Olist](https://github.com/javierbricenojimenez-lgtm/analisis-ecommerce-olist) | ¿Quién concentra los atrasos y cuánto afectan al cliente? | 39 vendedores acumulan el 28 % de los atrasos | SQL · Power BI · Excel |
+| [Rentabilidad de un local de comida](https://github.com/javierbricenojimenez-lgtm/rentabilidad-local-comida) | ¿Qué producto conviene empujar? | La empanada aporta más, pero el café deja más por unidad: propongo probar un combo | Excel |
 | [Gastos vs. presupuesto](https://github.com/javierbricenojimenez-lgtm/analisis-gastos-presupuesto-2014) | ¿Qué áreas gastaron más de lo planificado? | El gasto superó el plan en 5,85 %, y un área se pasó en 44,4 % | Excel · Power BI · DAX |
 | [Rentabilidad y presupuesto](https://github.com/javierbricenojimenez-lgtm/financial-performance) | ¿Por qué una empresa vende más, pero gana menos? | Ventas +8 %, utilidad −$3 millones, por mayores costos y gastos | SQL · Python |
 | [Control de facturas](https://github.com/javierbricenojimenez-lgtm/control-facturas-power-query) | ¿Qué facturas necesitan revisión? | Alertas por montos, órdenes de compra, proveedores y posibles duplicados | Excel · Power Query |
